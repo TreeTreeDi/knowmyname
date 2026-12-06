@@ -1,0 +1,18 @@
+package.json
+  h_f915f2c49f6df5 12-14
+scripts/check-invariants.mjs
+  h_f915f2c49f6df5 1-75
+scripts/sync-vercel-redirects.mjs
+  h_f915f2c49f6df5 1-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e7a7e123f33d21342d315b2aa7a523c96b0589bb",
+  "prompts": {},
+  "humans": {
+    "h_f915f2c49f6df5": {
+      "author": "Grok Bot <grokbot@local>"
+    }
+  }
+}
