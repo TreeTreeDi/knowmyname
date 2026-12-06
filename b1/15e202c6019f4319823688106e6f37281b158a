@@ -1,0 +1,16 @@
+AGENTS.md.draft.md
+  h_f915f2c49f6df5 1-24
+README.md
+  h_f915f2c49f6df5 53,83,92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b115e202c6019f4319823688106e6f37281b158a",
+  "prompts": {},
+  "humans": {
+    "h_f915f2c49f6df5": {
+      "author": "Grok Bot <grokbot@local>"
+    }
+  }
+}
