@@ -1,0 +1,14 @@
+src/content/posts/ai-coding-to-agentic-sdlc.md
+  h_f915f2c49f6df5 1-172
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1bf8826bd92fd734724e3af46e0192022b1adc46",
+  "prompts": {},
+  "humans": {
+    "h_f915f2c49f6df5": {
+      "author": "Grok Bot <grokbot@local>"
+    }
+  }
+}
