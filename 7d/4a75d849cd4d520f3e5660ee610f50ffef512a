@@ -1,0 +1,16 @@
+src/components/SiteHeader.astro
+  h_f915f2c49f6df5 27-31
+src/data/projects.ts
+  h_f915f2c49f6df5 14-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7d4a75d849cd4d520f3e5660ee610f50ffef512a",
+  "prompts": {},
+  "humans": {
+    "h_f915f2c49f6df5": {
+      "author": "Grok Bot <grokbot@local>"
+    }
+  }
+}
