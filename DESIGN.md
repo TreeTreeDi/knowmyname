@@ -14,10 +14,10 @@ Project-scoped visual taste for `seaside-blog-grokbot`. Keep work-project taste 
   Why: illustrations exist to guide content comprehension, not fill space.
   <!-- 2026-12-15: "配图不是只是配图 / 而是记得我只看配图也引导内容 / 帮我理解内容" -->
 
-- **Default to Nano Banana (`image-generator`) for post illustrations; minimalist `.svg` diagrams are allowed only if they strictly follow the 7 restraint rules below.**
-  Never ship hand-written `.svg` diagrams that look like rigid, nested-card PPT templates.
-  Why: Nano Banana preserves the editorial paper texture effortlessly; `.svg` is acceptable only when restrained and clean.
-  <!-- 2026-12-15: "图片只使用 banana 不要自己写" -> clarified "svg 也可以" -->
+- **Always generate post illustrations with Nano Banana (`image-generator`); never hand-write `.svg` diagrams.**
+  Enforced mechanically at build time by `scripts/check-images.mjs`.
+  Why: Nano Banana delivers consistent editorial paper texture and visual restraint; hand-written SVGs drift into rigid PPT-slop templates.
+  <!-- 2026-12-15: "图片只使用 banana 不要自己写" / "那挺好的 我感觉效果不错 那 就禁用 svg 吧" -->
 
 - **Enforce 7 restraint rules on every conceptual diagram:**
   1. **One idea per diagram (一图一意)** — never pack concept explanation + problem analysis + solution + conclusion into one image.
