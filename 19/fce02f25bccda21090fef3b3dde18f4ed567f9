@@ -1,0 +1,18 @@
+DESIGN.md
+  h_f915f2c49f6df5 17-20
+package.json
+  h_f915f2c49f6df5 8
+scripts/check-images.mjs
+  h_f915f2c49f6df5 1-37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "19fce02f25bccda21090fef3b3dde18f4ed567f9",
+  "prompts": {},
+  "humans": {
+    "h_f915f2c49f6df5": {
+      "author": "Grok Bot <grokbot@local>"
+    }
+  }
+}
