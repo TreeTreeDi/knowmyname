@@ -1,0 +1,16 @@
+AGENTS.md
+  h_f915f2c49f6df5 1-3
+DESIGN.md
+  h_f915f2c49f6df5 1-31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7b743902a4d91a804411bc365210958db55ed30c",
+  "prompts": {},
+  "humans": {
+    "h_f915f2c49f6df5": {
+      "author": "Grok Bot <grokbot@local>"
+    }
+  }
+}
