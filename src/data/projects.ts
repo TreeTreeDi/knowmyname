@@ -11,7 +11,10 @@ export const projectGroups: { label: string; ghost: string; items: Project[] }[]
   {
     label: 'Current Focus',
     ghost: 'Now',
-    items: [{ name: 'CloudQuery', desc: '数据库一体化操作平台', icon: 'database', href: 'https://cloudquery.club/' }],
+    items: [
+      { name: 'CloudQuery', desc: '数据库一体化操作平台', icon: 'database', href: 'https://cloudquery.club/' },
+      { name: 'Vibe Craft', desc: '个人交互实验室与设计风格标本馆', icon: 'grid', href: 'https://vibe-craft-gold.vercel.app/' },
+    ],
   },
   {
     label: 'Projects',
